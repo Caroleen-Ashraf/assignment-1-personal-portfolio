@@ -1,0 +1,190 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: beige;
+  color: rgb(4, 4, 71);
+  padding: 25px 15px;
+  margin: auto;
+  width: 80%;
+}
+.clear-fix{
+    clear: both;
+}
+
+
+.container{
+    width: 800;
+    margin: 0 auto;
+}
+
+/* ============ 1. Header card============= */
+.header-card{
+    background-color: rgb(4, 4, 71);
+    color: beige;
+    text-align: center;
+    padding: 50px 50px;
+    border-radius: 15px;
+}
+
+.header-card h1{
+font-weight: 900;
+}
+
+.header-links a{
+    color: beige;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 8px 20px;
+    border-radius: 20px;
+}
+
+
+/* White Content Cards (About, Skills, Experience) */
+.card{
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 14px;
+    margin: 3px;
+}
+.card h2{
+    color: rgb(4, 4, 71);
+    margin: 5px;
+}
+
+.part{
+    border: none;
+    border-top: 1px solid #031c3d;
+    margin-bottom: 20px;
+}
+
+/* ======== 2. About Me Section============ */
+
+
+.profile-img{
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid #05203a7a;
+    margin-top: 50px;
+}
+
+.about-text p {
+   color: rgb(4, 4, 71);
+   margin-bottom: 10px;
+
+
+}
+
+.about-text{
+    display: inline-block;
+    margin: 0 30px;
+    
+    
+}
+
+/* .about-content{
+    align-items: center;
+} */
+
+.about-text .tap{
+    display: inline-block;
+    margin-top: 6px;
+    background-color: rgb(4, 4, 71);
+    color: beige;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* ========= 3. Skills Section============ */
+
+.section-intro {
+  color: rgb(4, 4, 71);
+  margin: 10px;
+}
+
+
+.skill-card {
+  width: 45%;
+  background-color: rgb(4, 4, 71);
+  color: beige;
+  border: 1px solid #e8f0fe;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+  display: inline-block;
+}
+
+/* ========= 4. Experience Section =========== */
+
+.experience-item {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid rgb(4, 4, 71);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+  margin-top: 5px;
+}
+
+.exp-header {
+  margin-bottom: 12px;
+}
+
+.exp-details h3 {
+  color:  rgb(4, 4, 71);
+  margin-bottom: 2px;
+}
+
+.company-name {
+  display: block;
+  font-size: 0.9rem;
+  color: #0b66c3;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.exp-date {
+  display: block;
+  font-size: 0.82rem;
+  color: #64748b;
+}
+
+/* ========= 5. Contact Me Section ========= */
+
+.contact-card {
+  background-color:rgb(4, 4, 71);
+  color: beige;
+  padding: 32px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card h2 {
+  margin-bottom: 10px;
+}
+
+.contact-part {
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  margin-bottom: 18px;
+}
+
+.contact-card p {
+  font-size: 0.92rem;
+  color: #cbd5e1;
+  margin-bottom: 18px;
+}
+
+.contact-links a {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 9px 18px;
+  border-radius: 6px;
+}
